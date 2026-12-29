@@ -46,16 +46,16 @@ importers:
         specifier: ^18.3.1
         version: 18.3.7(@types/react@18.3.28)
       '@vitejs/plugin-react':
-        specifier: 6.4.0
+        specifier: ^6.4.0
         version: 6.4.0(vite@8.4.6(esbuild@0.28.0))
       esbuild:
-        specifier: 0.28.0
+        specifier: ^0.28.0
         version: 0.28.0
       typescript:
         specifier: ^5.6.3
         version: 5.9.3
       vite:
-        specifier: 8.4.6
+        specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.0)
 
   apps/renderer:
@@ -92,16 +92,16 @@ importers:
         specifier: ^18.3.1
         version: 18.3.7(@types/react@18.3.28)
       '@vitejs/plugin-react':
-        specifier: 6.4.0
+        specifier: ^6.4.0
         version: 6.4.0(vite@8.4.6(esbuild@0.28.0))
       esbuild:
-        specifier: 0.28.0
+        specifier: ^0.28.0
         version: 0.28.0
       typescript:
         specifier: ^5.6.3
         version: 5.9.3
       vite:
-        specifier: 8.4.6
+        specifier: ^8.4.6
         version: 8.4.6(esbuild@0.28.0)
 
   packages/render:
